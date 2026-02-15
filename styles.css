@@ -1,0 +1,112 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #1f2933, #0f172a);
+    font-family: 'Inter', system-ui, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.app-container {
+    width: 100%;
+    padding: 30px;
+}
+
+.main-card {
+    max-width: 900px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(16px);
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #e5e7eb;
+}
+
+h3 {
+    font-weight: 700;
+}
+
+label {
+    font-size: 0.9rem;
+    color: #cbd5f5;
+}
+
+.control-group {
+    margin-bottom: 22px;
+}
+
+/* Sliders */
+input[type="range"] {
+    width: 100%;
+    height: 6px;
+    border-radius: 6px;
+    background: linear-gradient(to right, #ef4444, #22c55e, #3b82f6);
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #ffffff;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+}
+
+/* Inputs numéricos */
+input[type="number"] {
+    background: rgba(255, 255, 255, 0.08);
+    border: none;
+    border-radius: 12px;
+    color: #fff;
+    text-align: center;
+}
+
+input[type="number"]:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #6366f1;
+}
+
+/* Color box */
+.color-box {
+    width: 260px;
+    height: 260px;
+    border-radius: 22px;
+    margin: auto;
+    background: rgb(0,0,0);
+    box-shadow:
+        0 20px 40px rgba(0,0,0,0.5),
+        inset 0 0 0 6px rgba(255,255,255,0.15);
+    transition: background-color 0.25s ease;
+}
+
+/* RGB y HEX */
+#rgbText {
+    font-size: 1.05rem;
+    opacity: 0.85;
+}
+
+#hexText {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: rgba(0,0,0,0.6);
+    letter-spacing: 1.2px;
+    margin-top: 6px;
+}
+
+/* Color picker discreto */
+input[type="color"] {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 2px solid rgba(255,255,255,0.4);
+    padding: 0;
+    cursor: pointer;
+    background: none;
+}
