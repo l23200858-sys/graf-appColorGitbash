@@ -64,4 +64,5 @@ azulNum.addEventListener("input", desdeControles);
 colorPicker.addEventListener("input", desdeColorPicker);
 
 // Inicializar
+
 actualizarDesdeRGB(0, 0, 0);
